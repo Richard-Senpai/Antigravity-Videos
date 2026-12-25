@@ -1,0 +1,159 @@
+{
+ "duration": 46.646,
+ "cues": [
+  {
+   "t": 0.2,
+   "type": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 2.02,
+   "type": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 3.45,
+   "type": "whoosh"
+  },
+  {
+   "t": 5.68,
+   "type": "pop",
+   "gain": 0.65
+  },
+  {
+   "t": 9.09,
+   "type": "whoosh"
+  },
+  {
+   "t": 9.34,
+   "type": "alarm",
+   "dur": 4.329,
+   "gain": 0.5
+  },
+  {
+   "t": 13.719,
+   "type": "whoosh"
+  },
+  {
+   "t": 13.919,
+   "type": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 17.28,
+   "type": "slam",
+   "gain": 0.7
+  },
+  {
+   "t": 18.336,
+   "type": "whoosh"
+  },
+  {
+   "t": 18.436,
+   "type": "heartbeat",
+   "gain": 0.8
+  },
+  {
+   "t": 18.856,
+   "type": "heartbeat",
+   "gain": 0.8
+  },
+  {
+   "t": 19.217,
+   "type": "heartbeat",
+   "gain": 0.8
+  },
+  {
+   "t": 19.528,
+   "type": "heartbeat",
+   "gain": 0.8
+  },
+  {
+   "t": 19.795,
+   "type": "heartbeat",
+   "gain": 0.8
+  },
+  {
+   "t": 20.035,
+   "type": "heartbeat",
+   "gain": 0.8
+  },
+  {
+   "t": 20.275,
+   "type": "heartbeat",
+   "gain": 0.8
+  },
+  {
+   "t": 20.34,
+   "type": "whoosh"
+  },
+  {
+   "t": 20.34,
+   "type": "slide",
+   "dur": 2.3759999999999977,
+   "gain": 0.55
+  },
+  {
+   "t": 22.716,
+   "type": "whoosh"
+  },
+  {
+   "t": 25.5,
+   "type": "bubbles",
+   "dur": 1.8,
+   "gain": 0.55
+  },
+  {
+   "t": 27.87,
+   "type": "whoosh"
+  },
+  {
+   "t": 29.23,
+   "type": "slam",
+   "gain": 0.75
+  },
+  {
+   "t": 30.138,
+   "type": "whoosh"
+  },
+  {
+   "t": 33.1,
+   "type": "alarm",
+   "dur": 2.1400000000000063,
+   "gain": 0.5
+  },
+  {
+   "t": 35.34,
+   "type": "whoosh"
+  },
+  {
+   "t": 38.48,
+   "type": "pop",
+   "gain": 0.65
+  },
+  {
+   "t": 39.1,
+   "type": "whoosh"
+  },
+  {
+   "t": 39.5,
+   "type": "slide",
+   "dur": 3.0199999999999987,
+   "gain": 0.5
+  },
+  {
+   "t": 41.82,
+   "type": "pop",
+   "gain": 0.65
+  },
+  {
+   "t": 43.051,
+   "type": "whoosh"
+  },
+  {
+   "t": 44.34,
+   "type": "pop",
+   "gain": 0.65
+  }
+ ]
+}

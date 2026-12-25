@@ -1,0 +1,27 @@
+{
+  "title": "What Happens If You Eat the World's Hottest Chili Pepper?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Guinness World Records (Oct 2023), 'Hottest chilli pepper' — Pepper X bred by Ed Currie averages 2,693,000 Scoville Heat Units",
+    "Caterina et al. / RCSB PDB-101 & NIH PMC4738735, 'Integrating TRPV1 Receptor Function with Capsaicin Psychophysics' (capsaicin activates TRPV1 heat/pain receptors without causing thermal tissue burns)",
+    "Penn State dairy protein & capsaicin studies (hydrophobic capsaicin spreads in water, while dairy casein binds and washes it away)"
+  ],
+  "lines": [
+    { "text": "What happens if you eat the world's hottest chili pepper?", "caps": "What *happens | if you *eat | the hottest *pepper?" },
+    { "text": "Within seconds, a chemical called capsaicin floods the nerve endings on your tongue,", "caps": "Within *seconds | *capsaicin | floods your *tongue" },
+    { "text": "tricking your heat sensors into thinking your mouth is literally on fire.", "caps": "Tricking *heat | *sensors | into *fire" },
+    { "text": "Nothing is actually burning, yet your brain hits the full panic button.", "caps": "Nothing is *burning | your *brain | hits *panic" },
+    { "text": "Your heart starts racing, and adrenaline surges through your bloodstream", "caps": "Your *heart | starts *racing | *adrenaline surges" },
+    { "text": "as your brain releases natural painkillers called endorphins to fight the shock.", "caps": "Natural *painkillers | called *endorphins | fight the *shock" },
+    { "text": "Reach for water? Big mistake.", "caps": "Reach for *water? | Big *mistake" },
+    { "text": "Capsaicin is an oil, so water only spreads the burn across your mouth.", "caps": "Capsaicin is *oil | so *water | spreads the *burn" },
+    { "text": "Instead, drink cold milk, where a protein called casein", "caps": "Drink cold *milk | a *protein | called *casein" },
+    { "text": "binds to the spicy oil and finally washes it away.", "caps": "Binds the *oil | and *washes | it *away" },
+    { "text": "So maybe, pour a glass before you bite.", "caps": "So *maybe | pour a *glass | before you *bite" }
+  ]
+}
