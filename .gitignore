@@ -8,6 +8,7 @@ __pycache__/
 *$py.class
 
 # Temporary audio & render frame files (final *.mp4 renders are tracked)
+.cache/
 *.mov
 *.wav
 *.part

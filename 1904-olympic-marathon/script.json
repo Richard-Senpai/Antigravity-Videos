@@ -1,0 +1,71 @@
+{
+  "title": "The Chaotic 1904 Olympic Marathon",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model_id": "eleven_v4",
+  "lead": 0.3,
+  "outro": 0.0,
+  "gap": 0.35,
+  "music": "bounce",
+  "sources": [
+    "Wikipedia / IOC, 'Athletics at the 1904 Summer Olympics – Men's marathon' (Aug 30, 1904 in St. Louis; 32 starters, 14 finishers; brutal ~90°F/32°C heat on dusty dirt roads with minimal water)",
+    "Smithsonian Magazine & Charles Lucas (1905 Official Report): chief organizer James E. Sullivan restricted water along the course to study 'purposeful dehydration'",
+    "Olympic historical records: Fred Lorz hitched an ~11-mile car ride, jogged across first claiming a 'joke', and was disqualified; Félix 'Andarín' Carvajal ran in cut-off street pants, ate spoiled orchard apples, napped, and placed 4th; Len Taunyane was chased roughly a mile off course by stray dogs and placed 9th; Thomas Hicks won gold (3:28:53) after trainers gave him raw egg whites, brandy, and small doses of strychnine and helped carry him across the line"
+  ],
+  "lines": [
+    {
+      "id": 1,
+      "text": "In nineteen oh four, Saint Louis hosted the most chaotic Olympic marathon ever run.",
+      "caps": "In 1904, | Saint | Louis | hosted | the most | chaotic | Olympic | marathon | ever | run.",
+      "gap": 0.35
+    },
+    {
+      "id": 2,
+      "text": "About thirty-two runners lined up in brutal summer heat, on dusty roads with barely any water.",
+      "caps": "About 32 | runners | lined | up | in brutal | summer | heat, | on dusty | roads | with | barely | any | water.",
+      "gap": 0.35
+    },
+    {
+      "id": 3,
+      "text": "Fred Lorz cramped up, rode roughly eleven miles in a car, hopped out near the end, and crossed first as a joke.",
+      "caps": "Fred | Lorz | cramped | up, | rode | roughly | 11 | miles | in a car, | hopped | out | near | the end, | and | crossed | first | as a | joke.",
+      "gap": 0.30
+    },
+    {
+      "id": 4,
+      "text": "Officials cheered, right up until they disqualified him.",
+      "gap": 0.45
+    },
+    {
+      "id": 5,
+      "text": "A Cuban postman ran in cut-off street pants, stopped to eat orchard apples, got cramps, and took a nap.",
+      "gap": 0.25
+    },
+    {
+      "id": 6,
+      "text": "And somehow still finished fourth.",
+      "caps": "And | somehow | still | finished | 4th.",
+      "gap": 0.45
+    },
+    {
+      "id": 7,
+      "text": "Len Taunyane got chased roughly a mile off course by stray dogs, yet still came in ninth.",
+      "caps": "Len | Taunyane | got | chased | roughly | a mile | off | course | by stray | dogs, | yet | still | came | in | 9th.",
+      "gap": 0.40
+    },
+    {
+      "id": 8,
+      "text": "And the real winner, Thomas Hicks? His trainers gave him raw eggs, brandy, and tiny doses of poison.",
+      "gap": 0.25
+    },
+    {
+      "id": 9,
+      "text": "They practically propped him across the finish line.",
+      "gap": 0.45
+    },
+    {
+      "id": 10,
+      "text": "Over half dropped out, making it the wildest footrace in Olympic history.",
+      "gap": 0.60
+    }
+  ]
+}

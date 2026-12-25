@@ -1,0 +1,68 @@
+{
+ "duration": 59.91,
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "In nineteen oh four, Saint Louis hosted the most chaotic Olympic marathon ever run.",
+   "start": 0.3,
+   "end": 5.82
+  },
+  {
+   "i": 1,
+   "text": "About thirty-two runners lined up in brutal summer heat, on dusty roads with barely any water.",
+   "start": 6.17,
+   "end": 12.89
+  },
+  {
+   "i": 2,
+   "text": "Fred Lorz cramped up, rode roughly eleven miles in a car, hopped out near the end, and crossed first as a joke.",
+   "start": 13.24,
+   "end": 21.48
+  },
+  {
+   "i": 3,
+   "text": "Officials cheered, right up until they disqualified him.",
+   "start": 21.78,
+   "end": 26.02
+  },
+  {
+   "i": 4,
+   "text": "A Cuban postman ran in cut-off street pants, stopped to eat orchard apples, got cramps, and took a nap.",
+   "start": 26.47,
+   "end": 33.75
+  },
+  {
+   "i": 5,
+   "text": "And somehow still finished fourth.",
+   "start": 34.0,
+   "end": 36.88
+  },
+  {
+   "i": 6,
+   "text": "Len Taunyane got chased roughly a mile off course by stray dogs, yet still came in ninth.",
+   "start": 37.33,
+   "end": 43.33
+  },
+  {
+   "i": 7,
+   "text": "And the real winner, Thomas Hicks? His trainers gave him raw eggs, brandy, and tiny doses of poison.",
+   "start": 43.73,
+   "end": 50.61
+  },
+  {
+   "i": 8,
+   "text": "They practically propped him across the finish line.",
+   "start": 50.86,
+   "end": 53.9
+  },
+  {
+   "i": 9,
+   "text": "Over half dropped out, making it the wildest footrace in Olympic history.",
+   "start": 54.35,
+   "end": 59.31
+  }
+ ]
+}
