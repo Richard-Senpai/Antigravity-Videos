@@ -1,0 +1,73 @@
+{
+ "duration": 43.661,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "What happens if you stop sleeping for forty eight hours?",
+   "start": 0.4,
+   "end": 3.453
+  },
+  {
+   "i": 1,
+   "text": "Every waking hour, a chemical called adenosine builds up in your brain,",
+   "start": 3.733,
+   "end": 8.333
+  },
+  {
+   "i": 2,
+   "text": "making your eyelids heavy and slowing your reactions down.",
+   "start": 8.913,
+   "end": 12.438
+  },
+  {
+   "i": 3,
+   "text": "By hour twenty four, your brain reacts like you're legally drunk.",
+   "start": 12.718,
+   "end": 16.584
+  },
+  {
+   "i": 4,
+   "text": "Think coffee fixes it? Nope, total myth.",
+   "start": 16.864,
+   "end": 19.521
+  },
+  {
+   "i": 5,
+   "text": "Caffeine only hides the tired signal, while sleep debt keeps piling up.",
+   "start": 19.801,
+   "end": 24.158
+  },
+  {
+   "i": 6,
+   "text": "Past thirty six hours, your immune defenses start dropping,",
+   "start": 24.438,
+   "end": 28.148
+  },
+  {
+   "i": 7,
+   "text": "and by hour forty eight, your brain forces microsleeps,",
+   "start": 28.668,
+   "end": 32.258
+  },
+  {
+   "i": 8,
+   "text": "shutting off for seconds at a time, even with your eyes open.",
+   "start": 32.688,
+   "end": 36.509
+  },
+  {
+   "i": 9,
+   "text": "And if one hits behind the wheel, you won't even know you blacked out.",
+   "start": 36.789,
+   "end": 40.555
+  },
+  {
+   "i": 10,
+   "text": "So maybe, just go to bed.",
+   "start": 40.835,
+   "end": 42.481
+  }
+ ]
+}

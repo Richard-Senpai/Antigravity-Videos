@@ -1,0 +1,28 @@
+{
+  "title": "What Happens If You Stop Sleeping for 48 Hours?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "sources": [
+    "Dawson, D. & Reid, K. (1997), Nature 388:235, 'Fatigue, alcohol and performance impairment' (24 hours awake impairs cognitive-motor performance similarly to 0.10% BAC)",
+    "Cleveland Clinic, 'How Long Can You Go Without Sleep?' (36-48 hours weakens immune defenses and triggers involuntary microsleeps up to 30 seconds, even with eyes open)",
+    "Poudel et al. (2014), Human Brain Mapping 35(1):257-269, 'Losing the struggle to stay awake: divergent thalamic and cortical activity during microsleeps'",
+    "Sleep Foundation / NIH sleep-wake homeostasis overview (adenosine builds up during wakefulness; caffeine blocks adenosine receptors without clearing sleep pressure)"
+  ],
+  "lines": [
+    { "text": "What happens if you stop sleeping for forty eight hours?", "caps": "WHAT *HAPPENS | STOP *SLEEPING | FOR 48 *HOURS?" },
+    { "text": "Every waking hour, a chemical called adenosine builds up in your brain,", "caps": "EVERY *HOUR | *ADENOSINE | BUILDS *UP" },
+    { "text": "making your eyelids heavy and slowing your reactions down.", "caps": "MAKING *EYELIDS | *HEAVY | SLOWING *REACTIONS" },
+    { "text": "By hour twenty four, your brain reacts like you're legally drunk.", "caps": "BY HOUR *24 | REACTS *LIKE | LEGALLY *DRUNK" },
+    { "text": "Think coffee fixes it? Nope, total myth.", "caps": "THINK *COFFEE | *FIXES IT? | TOTAL *MYTH" },
+    { "text": "Caffeine only hides the tired signal, while sleep debt keeps piling up.", "caps": "CAFFEINE *HIDES | TIRED *SIGNAL | DEBT *PILES UP" },
+    { "text": "Past thirty six hours, your immune defenses start dropping,", "caps": "PAST 36 *HOURS | IMMUNE *DEFENSES | START *DROPPING" },
+    { "text": "and by hour forty eight, your brain forces microsleeps,", "caps": "BY HOUR *48 | YOUR *BRAIN | FORCES *MICROSLEEPS" },
+    { "text": "shutting off for seconds at a time, even with your eyes open.", "caps": "SHUTTING *OFF | FOR *SECONDS | EYES *OPEN" },
+    { "text": "And if one hits behind the wheel, you won't even know you blacked out.", "caps": "IF ONE *HITS | BEHIND THE *WHEEL | BLACKED *OUT" },
+    { "text": "So maybe, just go to bed.", "caps": "SO *MAYBE... | GO TO *BED" }
+  ]
+}
