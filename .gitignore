@@ -1,0 +1,25 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+*.venv
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Rendered media & temporary files
+*.mp4
+*.mov
+*.wav
+*.part
+renders/
+frames/
+review/f*/
+tmp_frames/
+*.tmp
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
