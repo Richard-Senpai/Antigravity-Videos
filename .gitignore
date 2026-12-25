@@ -7,12 +7,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Rendered media & temporary files
-*.mp4
+# Temporary audio & render frame files (final *.mp4 renders are tracked)
 *.mov
 *.wav
 *.part
-renders/
 frames/
 review/f*/
 tmp_frames/
